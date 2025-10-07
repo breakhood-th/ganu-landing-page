@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GANU - Gà Nướng Ống Tre: Tinh hoa ẩm thực Tây Nguyên. Gà ta thả vườn nướng trong ống tre tự nhiên, hương vị đậm đà khó quên.">
+    <meta property="og:title" content="GANU - Gà Nướng Ống Tre">
+    <meta property="og:description" content="Tinh hoa ẩm thực Tây Nguyên - Gà ta thả vườn nướng trong ống tre tự nhiên">
+    <meta property="og:image" content="./assets/images/hero-1.jpg">
+    <title>GANU - Gà Nướng Ống Tre | Tinh Hoa Ẩm Thực Tây Nguyên</title>
+    <link rel="stylesheet" href="./assets/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Floating Call Button -->
+    <a href="tel:0922958678" class="floating-call" aria-label="Gọi ngay">
+        <i class="fas fa-phone-alt"></i>
+    </a>
+
+    <!-- Floating Chat Buttons -->
+    <div class="floating-chat">
+        <a href="https://zalo.me/0922958678" target="_blank" class="chat-button zalo" aria-label="Chat Zalo">
+            <i class="fas fa-comment-dots"></i>
+        </a>
+        <a href="https://m.me/ganu" target="_blank" class="chat-button messenger" aria-label="Chat Messenger">
+            <i class="fab fa-facebook-messenger"></i>
+        </a>
+    </div>
+
+    <!-- Promotion Banner -->
+    <div class="promo-banner" id="promoBanner">
+        <div class="promo-content">
+            <i class="fas fa-gift"></i>
+            <span id="promoText">🎉 Mua 2 combo tặng 1 nước chấm đặc biệt – Hôm nay thôi!</span>
+        </div>
+        <button class="promo-close" onclick="closePromoBanner()">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <h1>GANU</h1>
+                    <span>Gà Nướng Ống Tre</span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home">Trang Chủ</a></li>
+                    <li><a href="#about">Giới Thiệu</a></li>
+                    <li><a href="#menu">Thực Đơn</a></li>
+                    <li><a href="#gallery">Thư Viện</a></li>
+                    <li><a href="#branches">Chi Nhánh</a></li>
+                    <li><a href="#reviews">Đánh Giá</a></li>
+                    <li><a href="#order" class="btn-order-nav">Đặt Hàng</a></li>
+                </ul>
+                <div class="cart-icon" id="cartIcon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-slider">
+            <div class="hero-slide active">
+                <img src="./assets/images/hero-1.jpg" alt="Gà nướng ống tre GANU">
+            </div>
+            <div class="hero-slide">
+                <img src="./assets/images/hero-2.jpg" alt="Gà nướng ống tre truyền thống">
+            </div>
+            <div class="hero-slide">
+                <img src="./assets/images/dish-3.jpg" alt="Gà nướng ống tre đặc sắc">
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">GANU</h1>
+            <p class="hero-subtitle">Gà Nướng Ống Tre</p>
+            <p class="hero-slogan">Tinh Hoa Ẩm Thực Tây Nguyên</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Khám Phá Menu</a>
+                <a href="#about" class="btn btn-secondary">Xem Hành Trình</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="10000">0</div>
+                    <div class="stat-label">Khách Hàng</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="3">0</div>
+                    <div class="stat-label">Chi Nhánh</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="5">0</div>
+                    <div class="stat-label">Năm Kinh Nghiệm</div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Hành Trình Tạo Nên Gà Nướng Ống Tre GANU</h2>
+                <p class="section-subtitle">Từ núi rừng Tây Nguyên đến bàn ăn của bạn</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>GANU ra đời từ niềm đam mê với ẩm thực truyền thống Tây Nguyên và mong muốn mang đến cho thực khách những trải nghiệm ẩm thực độc đáo, chân thật nhất.</p>
+                    <p>Mỗi con gà của GANU đều là gà ta thả vườn, được chọn lọc kỹ càng. Chúng tôi sử dụng ống tre rừng tự nhiên, kết hợp với công thức tẩm ướp gia vị bí truyền được truyền từ thế hệ này sang thế hệ khác.</p>
+                    <p>Quy trình nướng gà trong ống tre không chỉ giúp giữ trọn vẹn độ mềm, ngọt tự nhiên của thịt mà còn thấm đẫm hương thơm đặc trưng của tre núi, tạo nên một hương vị khó quên.</p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>100% Gà ta thả vườn</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Tre rừng tự nhiên</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Công thức tẩm ướp độc quyền</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="./assets/images/product-1.jpg" alt="Quy trình nướng gà GANU">
+                    <div class="about-video-btn" onclick="openVideoModal()">
+                        <i class="fas fa-play"></i>
+                        <span>Xem Video</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Thực Đơn Đa Dạng - Combo Hấp Dẫn</h2>
+                <p class="section-subtitle">Chọn món yêu thích của bạn</p>
+            </div>
+            <div class="menu-filter">
+                <button class="filter-btn active" data-filter="all">Tất Cả</button>
+                <button class="filter-btn" data-filter="combo">Combo</button>
+                <button class="filter-btn" data-filter="single">Món Lẻ</button>
+                <button class="filter-btn" data-filter="side">Món Phụ</button>
+            </div>
+            <div class="menu-grid" id="menuGrid">
+                <!-- Menu items will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Thư Viện Hình Ảnh</h2>
+                <p class="section-subtitle">Những khoảnh khắc đáng nhớ tại GANU</p>
+            </div>
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Gallery items will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Branches Section -->
+    <section class="branches" id="branches">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">GANU Đã Có Mặt Tại...</h2>
+                <p class="section-subtitle">Tìm chi nhánh gần bạn nhất</p>
+            </div>
+            <div class="branches-content">
+                <div class="branch-selector">
+                    <button class="btn btn-primary" onclick="findNearestBranch()">
+                        <i class="fas fa-location-arrow"></i> Tìm Chi Nhánh Gần Bạn
+                    </button>
+                    <select id="branchSelect" onchange="selectBranch(this.value)">
+                        <option value="">Chọn chi nhánh</option>
+                        <option value="0">Chi nhánh Hoàng Mai</option>
+                        <option value="1">Chi nhánh Quỳnh Mai</option>
+                        <option value="2">Chi nhánh Tân Mai</option>
+                    </select>
+                </div>
+                <div class="map-container">
+                    <div id="map" class="map-placeholder">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <p>Bản đồ Google Maps sẽ hiển thị tại đây</p>
+                        <p class="map-note">Tích hợp Google Maps API để hiển thị các chi nhánh</p>
+                    </div>
+                </div>
+                <div class="branch-list">
+                    <div class="branch-card">
+                        <h3>Chi nhánh Tân Mai</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Chân dốc Quỳnh Lập, P.Tân Mai, Nghệ An</p>
+                        <p><i class="fas fa-clock"></i> 16:00 - 19:00 hàng ngày</p>
+                        <div class="branch-actions">
+                            <a href="https://maps.google.com" target="_blank" class="btn btn-small">
+                                <i class="fas fa-directions"></i> Chỉ Đường
+                            </a>
+                            <a href="tel:0922958678" class="btn btn-small btn-secondary">
+                                <i class="fas fa-phone"></i> Gọi Ngay
+                            </a>
+                        </div>
+                    </div>
+                    <div class="branch-card">
+                        <h3>Chi nhánh Hoàng Mai</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> 196 Nguyễn Tất Thành, P.Hoàng Mai, Nghệ An</p>
+                        <p><i class="fas fa-clock"></i> 10:00 - 22:00 hàng ngày</p>
+                        <div class="branch-actions">
+                            <a href="https://maps.google.com" target="_blank" class="btn btn-small">
+                                <i class="fas fa-directions"></i> Chỉ Đường
+                            </a>
+                            <a href="tel:0922958678" class="btn btn-small btn-secondary">
+                                <i class="fas fa-phone"></i> Gọi Ngay
+                            </a>
+                        </div>
+                    </div>
+                    <div class="branch-card">
+                        <h3>Chi nhánh Quỳnh Mai</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Ngã 4 Bà Hiên, P.Quỳnh Mai, Nghệ An</p>
+                        <p><i class="fas fa-clock"></i> 16:00 - 19:00 hàng ngày</p>
+                        <div class="branch-actions">
+                            <a href="https://maps.google.com" target="_blank" class="btn btn-small">
+                                <i class="fas fa-directions"></i> Chỉ Đường
+                            </a>
+                            <a href="tel:0922958678" class="btn btn-small btn-secondary">
+                                <i class="fas fa-phone"></i> Gọi Ngay
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Khách Hàng Nói Gì Về GANU?</h2>
+                <p class="section-subtitle">Những phản hồi chân thật từ thực khách</p>
+            </div>
+            <div class="reviews-carousel">
+                <button class="carousel-btn prev" onclick="moveReviewCarousel(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="reviews-container" id="reviewsContainer">
+                    <!-- Reviews will be dynamically inserted here -->
+                </div>
+                <button class="carousel-btn next" onclick="moveReviewCarousel(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            <div class="review-form-section">
+                <h3>Chia Sẻ Trải Nghiệm Của Bạn</h3>
+                <form class="review-form" id="reviewForm">
+                    <div class="form-row">
+                        <input type="text" id="reviewName" placeholder="Họ và tên" required>
+                        <div class="rating-input">
+                            <span>Đánh giá:</span>
+                            <div class="stars-input" id="starsInput">
+                                <i class="far fa-star" data-rating="1"></i>
+                                <i class="far fa-star" data-rating="2"></i>
+                                <i class="far fa-star" data-rating="3"></i>
+                                <i class="far fa-star" data-rating="4"></i>
+                                <i class="far fa-star" data-rating="5"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <textarea id="reviewText" placeholder="Chia sẻ cảm nhận của bạn về GANU..." rows="4" required></textarea>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> Gửi Đánh Giá
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Commitment Section -->
+    <section class="commitment">
+        <div class="container">
+            <div class="commitment-grid">
+                <div class="commitment-item">
+                    <div class="commitment-icon">
+                        <i class="fas fa-drumstick-bite"></i>
+                    </div>
+                    <h3>100% Gà Ta Thả Vườn</h3>
+                    <p>Cam kết chất lượng từ nguồn gốc</p>
+                </div>
+                <div class="commitment-item">
+                    <div class="commitment-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>Giao Hàng Nhanh 30 Phút</h3>
+                    <p>Gà nóng hổi đến tận nhà</p>
+                </div>
+                <div class="commitment-item">
+                    <div class="commitment-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Công Thức Độc Quyền</h3>
+                    <p>Hương vị không thể trộn lẫn</p>
+                </div>
+                <div class="commitment-item">
+                    <div class="commitment-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Phục Vụ Tận Tâm</h3>
+                    <p>Sự hài lòng của bạn là niềm vui của chúng tôi</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section class="order" id="order">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Đặt Hàng Nhanh - Giao Tận Nơi</h2>
+                <p class="section-subtitle">Điền thông tin và chúng tôi sẽ liên hệ ngay</p>
+            </div>
+            <div class="order-content">
+                <form class="order-form" id="orderForm">
+                    <div class="form-group">
+                        <label for="customerName">Họ và tên *</label>
+                        <input type="text" id="customerName" required placeholder="Nhập họ tên của bạn">
+                    </div>
+                    <div class="form-group">
+                        <label for="customerPhone">Số điện thoại *</label>
+                        <input type="tel" id="customerPhone" required placeholder="Nhập số điện thoại">
+                    </div>
+                    <div class="form-group">
+                        <label for="customerAddress">Địa chỉ giao hàng *</label>
+                        <input type="text" id="customerAddress" required placeholder="Nhập địa chỉ của bạn">
+                    </div>
+                    <div class="form-group">
+                        <label for="orderType">Hình thức *</label>
+                        <select id="orderType" required>
+                            <option value="delivery">Giao tận nơi</option>
+                            <option value="pickup">Đến lấy tại chi nhánh</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="orderBranch">Chi nhánh</label>
+                        <select id="orderBranch">
+                            <option value="">Chọn chi nhánh gần bạn</option>
+                            <option value="q1">Chi nhánh Quận 1</option>
+                            <option value="q3">Chi nhánh Quận 3</option>
+                            <option value="bt">Chi nhánh Bình Thạnh</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="orderNote">Ghi chú</label>
+                        <textarea id="orderNote" rows="3" placeholder="Ghi chú thêm cho đơn hàng (nếu có)"></textarea>
+                    </div>
+                    <div class="order-summary" id="orderSummary">
+                        <h3>Đơn hàng của bạn</h3>
+                        <div id="orderItems"></div>
+                        <div class="order-total">
+                            <span>Tổng cộng:</span>
+                            <span id="orderTotal">0đ</span>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-large">
+                        <i class="fas fa-check-circle"></i> Hoàn Tất Đơn Hàng
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Đăng Ký Nhận Ưu Đãi</h2>
+                    <p>Nhận thông tin về các chương trình khuyến mãi và ưu đãi đặc biệt từ GANU</p>
+                </div>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Nhập email của bạn" required>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-envelope"></i> Đăng Ký
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>GANU - Gà Nướng Ống Tre</h3>
+                    <p>Tinh hoa ẩm thực Tây Nguyên, mang đến trải nghiệm ẩm thực độc đáo và khó quên.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" aria-label="Zalo"><i class="fas fa-comment-dots"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Liên Hệ</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Trụ sở chính: 196 Nguyễn Tất Thành, P.Hoàng Mai, Nghệ An</p>
+                    <p><i class="fas fa-phone"></i> Hotline: 0922.958.678</p>
+                    <p><i class="fas fa-envelope"></i> Email: contact@ganu.vn</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Chính Sách</h4>
+                    <ul>
+                        <li><a href="#">Chính sách giao hàng</a></li>
+                        <li><a href="#">Chính sách đổi trả</a></li>
+                        <li><a href="#">Chính sách bảo mật</a></li>
+                        <li><a href="#">Điều khoản sử dụng</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Giờ Mở Cửa</h4>
+                    <p>Thứ 2 - Chủ Nhật</p>
+                    <p><strong>10:00 - 22:00</strong></p>
+                    <p class="footer-note">Phục vụ cả ngày lễ, Tết</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 GANU - Gà Nướng Ống Tre. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Cart Modal -->
+    <div class="modal" id="cartModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Giỏ Hàng Của Bạn</h2>
+                <button class="close-modal" onclick="closeCartModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body" id="cartModalBody">
+                <!-- Cart items will be dynamically inserted here -->
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" onclick="closeCartModal()">Tiếp Tục Chọn Món</button>
+                <button class="btn btn-primary" onclick="proceedToOrder()">Đặt Hàng Ngay</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Detail Modal -->
+    <div class="modal" id="productModal">
+        <div class="modal-content product-modal-content">
+            <button class="close-modal" onclick="closeProductModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body" id="productModalBody">
+                <!-- Product details will be dynamically inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Video Modal -->
+    <div class="modal" id="videoModal">
+        <div class="modal-content video-modal-content">
+            <button class="close-modal" onclick="closeVideoModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body">
+                <div class="video-container">
+                    <iframe width="100%" height="500" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery Modal -->
+    <div class="modal" id="galleryModal">
+        <div class="modal-content gallery-modal-content">
+            <button class="close-modal" onclick="closeGalleryModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <button class="gallery-nav prev" onclick="navigateGallery(-1)">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="gallery-nav next" onclick="navigateGallery(1)">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            <div class="modal-body" id="galleryModalBody">
+                <!-- Gallery image will be displayed here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Order Confirmation Modal -->
+    <div class="modal" id="confirmationModal">
+        <div class="modal-content confirmation-modal">
+            <div class="modal-body">
+                <div class="confirmation-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h2>Đơn Hàng Đã Được Ghi Nhận!</h2>
+                <p>Cảm ơn bạn đã đặt hàng tại GANU.</p>
+                <p>Nhân viên của chúng tôi sẽ liên hệ với bạn trong giây lát. ❤️</p>
+                <button class="btn btn-primary" onclick="closeConfirmationModal()">Đóng</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Promo Popup -->
+    <div class="promo-popup" id="promoPopup">
+        <div class="promo-popup-content">
+            <button class="close-modal" onclick="closePromoPopup()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="promo-popup-body">
+                <i class="fas fa-gift promo-popup-icon"></i>
+                <h2>Ưu Đãi Đặc Biệt!</h2>
+                <p>Nhận ngay mã giảm giá <strong>50.000đ</strong> cho đơn hàng đầu tiên</p>
+                <div class="promo-code">GANU2024</div>
+                <button class="btn btn-primary" onclick="copyPromoCode()">
+                    <i class="fas fa-copy"></i> Sao Chép Mã
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>
